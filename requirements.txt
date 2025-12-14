@@ -1,0 +1,8 @@
+# Pour l'UI (le point d'entrée de votre application, même si vide pour l'instant)
+Flask
+
+# Pour la connexion à PostgreSQL
+psycopg
+
+# Pour lire le fichier .env
+python-dotenv

@@ -1,0 +1,14 @@
+# Dépendances Python
+__pycache__/
+*.pyc
+
+# Variables d'environnement et secrets (CRITIQUE)
+.env
+
+# Dossier virtual environment
+venv/
+.venv/
+
+# Fichiers spécifiques à l'OS ou l'IDE
+.DS_Store
+.vscode/
